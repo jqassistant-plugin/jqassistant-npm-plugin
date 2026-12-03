@@ -3,12 +3,12 @@
   <context>
     <build>
       <name>jQAssistant NPM Plugin</name>
-      <timestamp>2026-06-19T11:12:59.152Z</timestamp>
+      <timestamp>2026-12-03T14:36:34.983Z</timestamp>
       <properties></properties>
     </build>
   </context>
-  <group id="jqassistant-plugin:Default" date="2026-06-19T11:13:40">
-    <group id="jqassistant-plugin-maven:Default" date="2026-06-19T11:13:40">
+  <group id="jqassistant-plugin:Default" date="2026-12-03T14:37:12">
+    <group id="jqassistant-plugin-maven:Default" date="2026-12-03T14:37:12">
       <constraint id="jqassistant-plugin-maven:GroupId">
         <description>The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.&lt;project&gt;'.</description>
         <verificationResult>
@@ -17,7 +17,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>113</duration>
+        <duration>86</duration>
       </constraint>
       <concept id="jqassistant-plugin-maven:ParentProject" abstract="false">
         <description>Labels all Maven projects which declare "org.jqassistant.plugin:parent" as parent module with "Parent".</description>
@@ -41,7 +41,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>120</duration>
+        <duration>117</duration>
       </concept>
       <constraint id="jqassistant-plugin-maven:MavenModulesMustUseParentGroupId">
         <description>All Maven projects must define the same groupId as the parent of the plugin project.</description>
@@ -51,7 +51,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>84</duration>
+        <duration>68</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -64,7 +64,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>84</duration>
+        <duration>89</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -77,7 +77,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>105</duration>
+        <duration>82</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -90,14 +90,14 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>199</duration>
+        <duration>153</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>913</duration>
+      <duration>788</duration>
     </group>
-    <group id="jqassistant-plugin-test:Default" date="2026-06-19T11:13:41">
+    <group id="jqassistant-plugin-test:Default" date="2026-12-03T14:37:13">
       <concept id="junit5:ParameterizedTestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
 labels them with "Test", "Parameterized", and "Junit5".</description>
@@ -107,7 +107,7 @@ labels them with "Test", "Parameterized", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>72</duration>
+        <duration>67</duration>
       </concept>
       <concept id="junit5:TestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.Test") and
@@ -117,24 +117,6 @@ labels them with "Test" and "Junit5".</description>
             <column>Test</column>
           </columns>
           <rows count="10">
-            <row key="bfeea9578f51c6ac835f12daf8bd793a64bb69a884ccd8c5b7c136fcb643875b">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="294" endLine="307">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void manAsString()</value>
-              </column>
-            </row>
-            <row key="53e8f0440eb961815391348856128a9c701872d36fb79f6655139f02846cddbf">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="24" endLine="32">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void minimal()</value>
-              </column>
-            </row>
             <row key="0adc3704f702de746eae140f0877fcc8a1fe853aa907499498142ba86a90afdc">
               <column name="Test">
                 <element language="Java">Method</element>
@@ -144,22 +126,22 @@ labels them with "Test" and "Junit5".</description>
                 <value>void repositoryAsString()</value>
               </column>
             </row>
-            <row key="08741f377db338ee098811a2216df97308e4dea648bad20a2a34b5b52074f7a0">
+            <row key="bfeea9578f51c6ac835f12daf8bd793a64bb69a884ccd8c5b7c136fcb643875b">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="199" endLine="210">
+                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="294" endLine="307">
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
-                <value>void invalidProperties()</value>
+                <value>void manAsString()</value>
               </column>
             </row>
-            <row key="4d6ce49dd4374ed6b04a13be99980afed5919c38dcfe1e4c669b1b84a6e749b3">
+            <row key="63f4e49563db253628fbd5be4929a8e5cc2b2ccf1fc4b9c4591bfde95a6bcc83">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="244" endLine="257">
+                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="214" endLine="233">
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
-                <value>void binAsString()</value>
+                <value>void authorAsString()</value>
               </column>
             </row>
             <row key="847712ed2585fc9eefc6b1ea782f3487056df46207017709e094e05225b58287">
@@ -171,6 +153,15 @@ labels them with "Test" and "Junit5".</description>
                 <value>void exportsAsString()</value>
               </column>
             </row>
+            <row key="08741f377db338ee098811a2216df97308e4dea648bad20a2a34b5b52074f7a0">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="199" endLine="210">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void invalidProperties()</value>
+              </column>
+            </row>
             <row key="a0ee90dadc2a5dd1144cc9e517bfaf37ff3798c5f05a91f3453fe3483c27b559">
               <column name="Test">
                 <element language="Java">Method</element>
@@ -178,6 +169,24 @@ labels them with "Test" and "Junit5".</description>
                   <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void full()</value>
+              </column>
+            </row>
+            <row key="4d6ce49dd4374ed6b04a13be99980afed5919c38dcfe1e4c669b1b84a6e749b3">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="244" endLine="257">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void binAsString()</value>
+              </column>
+            </row>
+            <row key="53e8f0440eb961815391348856128a9c701872d36fb79f6655139f02846cddbf">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="24" endLine="32">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void minimal()</value>
               </column>
             </row>
             <row key="b8133a3bcc579984904c896f49cbbe5b22cc493eddaf076bf558a1ae283e9452">
@@ -198,15 +207,6 @@ labels them with "Test" and "Junit5".</description>
                 <value>void resolveWorkspaces()</value>
               </column>
             </row>
-            <row key="63f4e49563db253628fbd5be4929a8e5cc2b2ccf1fc4b9c4591bfde95a6bcc83">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/npm/PackageJsonScannerPluginIT.java" startLine="214" endLine="233">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-npm-plugin/2.2.0-SNAPSHOT/jqassistant-npm-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-npm-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void authorAsString()</value>
-              </column>
-            </row>
           </rows>
         </result>
         <verificationResult>
@@ -215,7 +215,7 @@ labels them with "Test" and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>89</duration>
+        <duration>70</duration>
       </concept>
       <concept id="junit5:TestTemplateMethod" abstract="false">
         <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
@@ -226,7 +226,7 @@ with "Junit5", "Test" and "Template".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>87</duration>
+        <duration>65</duration>
       </concept>
       <concept id="junit5:RepeatedTestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.RepeatedTest") and
@@ -237,7 +237,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>59</duration>
+        <duration>48</duration>
       </concept>
       <concept id="junit5:TestClass" abstract="false">
         <description>Labels all classes containing test methods with "Test" and "Junit5".</description>
@@ -279,7 +279,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>83</duration>
+        <duration>75</duration>
         <required-concept id="junit5:ParameterizedTestMethod">
           <status>success</status>
         </required-concept>
@@ -301,7 +301,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>95</duration>
+        <duration>89</duration>
         <required-concept id="junit5:TestClass">
           <status>success</status>
         </required-concept>
@@ -314,14 +314,14 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>26</duration>
+        <duration>24</duration>
         <required-concept id="jqassistant-plugin-test:IT">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>565</duration>
+      <duration>493</duration>
     </group>
-    <group id="jqassistant-plugin-plugin:Default" date="2026-06-19T11:13:41">
+    <group id="jqassistant-plugin-plugin:Default" date="2026-12-03T14:37:13">
       <concept id="neo4j:Procedure" abstract="false">
         <description>Labels all types annotated with "@org.neo4j.procedure.Procedure" with `Neo4j` and `Procedure`.</description>
         <verificationResult>
@@ -330,7 +330,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>48</duration>
+        <duration>50</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginDescriptor" abstract="false">
         <description>Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`.</description>
@@ -362,7 +362,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>55</duration>
+        <duration>45</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersProcedure" abstract="false">
         <description>Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
@@ -373,7 +373,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>172</duration>
+        <duration>129</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
@@ -403,7 +403,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>64</duration>
+        <duration>41</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction" abstract="false">
         <description>Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
@@ -414,7 +414,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>156</duration>
+        <duration>115</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
@@ -427,7 +427,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>45</duration>
+        <duration>34</duration>
         <required-concept id="neo4j:UserFunction">
           <status>success</status>
         </required-concept>
@@ -443,14 +443,14 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="3">minor</severity>
-        <duration>153</duration>
+        <duration>130</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>813</duration>
+      <duration>650</duration>
     </group>
-    <group id="jqassistant-plugin-package:Default" date="2026-06-19T11:13:42">
+    <group id="jqassistant-plugin-package:Default" date="2026-12-03T14:37:14">
       <concept id="java:GeneratedLombokType" abstract="false">
         <description>Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config').</description>
         <result>
@@ -471,7 +471,7 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>warning</status>
         <severity level="3">minor</severity>
-        <duration>53</duration>
+        <duration>46</duration>
       </concept>
       <concept id="java:GeneratedType" abstract="false">
         <description>Reports the count of types labeled with `Generated`, grouped by containing artifact.</description>
@@ -494,13 +494,13 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>106</duration>
+        <duration>90</duration>
         <required-concept id="java:GeneratedType">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>181</duration>
+      <duration>153</duration>
     </group>
-    <duration>183</duration>
+    <duration>154</duration>
   </group>
 </jqassistant-report>
